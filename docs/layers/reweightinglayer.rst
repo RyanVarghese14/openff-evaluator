@@ -18,7 +18,7 @@ not been previously simulated, but for which simulations have been previously ru
 cached. It inherits the |workflow_calculation_layer| base layer, and primarily makes use of the built-in
 :doc:`workflow <../workflows/workflows>` engine to perform the required calculations.
 
-Because MBAR is a technique which reprocesses exisiting simulation data rather than re-running new simulations, it is
+Because MBAR is a technique which reprocesses existing simulation data rather than re-running new simulations, it is
 typically several fold faster than the :doc:`simulation layer <simulationlayer>` provided it has cached simulation data
 (made accessible via a :doc:`storage backend <../storage/storagebackend>`) available. Any properties for which the
 required data (see :ref:`layers/reweightinglayer:Calculation Schema`) is not available will be skipped.
